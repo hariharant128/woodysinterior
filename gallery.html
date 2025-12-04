@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interior Design</title>
+<link rel="stylesheet" href="gallery.css">
+<link rel="icon" type="image/jpeg" href="logo.png">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+
+
+</head>
+<body>
+
+<header>
+  <div class="logo-box">
+    <div class="logo-circle"></div>
+    <div class="logo">Woodys Interior</div>
+  </div>
+
+  <!-- Hamburger ONLY for mobile -->
+  <input type="checkbox" id="menu-toggle">
+  <label for="menu-toggle" class="hamburger">&#9776;</label>
+
+  <nav class="menu">
+    <ul>
+      <li><a href="index.html#home">HOME</a></li>
+      <li><a href="index.html#service">SERVICE</a></li>
+      <li><a href="index.html#project">PROJECTS</a></li>
+      <li><a href="index.html#about">ABOUT</a></li>
+      <li><a href="index.html#testimonial">TESTIMONIALS</a></li>
+      <li><a href="index.html#contact">CONTACT</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>Where Aesthetics Meet Purpose</h1>
+  <p>Where your vision becomes a space that embraces you.</p>
+ 
+</section>
+
+
+
+
+
+
+<!-- ===================== GALLERY TITLE ===================== -->
+<section class="gallery-title reveal">
+  <h1>Popular <span>Projects</span></h1>
+  <p>Explore more interior works crafted with passion and detail.</p>
+</section>
+
+<!-- ===================== GALLERY GRID ===================== -->
+<section class="gallery-section">
+
+  <div class="gallery-grid" id="gallery">
+   
+  </div>
+
+</section>
+
+<!-- ===================== LIGHTBOX POP-UP ===================== -->
+<div id="lightbox" class="lightbox">
+  <span class="close" onclick="closeLightbox()">&times;</span>
+  <img class="lightbox-img" id="lightbox-img">
+  <div class="lightbox-nav">
+    <span class="prev" onclick="changeImg(-1)">&#10094;</span>
+    <span class="next" onclick="changeImg(1)">&#10095;</span>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="main-footer">
+
+  <div class="footer-container">
+
+    <!-- CONTACT COLUMN -->
+    <div class="footer-box">
+      <h3>Contact Us</h3>
+      <p><i class="fas fa-envelope"></i> woodys.interior@outlook.com</p>
+      <p><i class="fas fa-phone-alt"></i> +91 96001 23182</p>
+
+      <h4>Address</h4>
+      <p>26/3, Sarathy Nagar,<br>1st Street, Lakshmipuram,<br>Kolathur, Chennai 600099.</p>
+    </div>
+
+    <!-- QUICK LINKS COLUMN -->
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#service">Services</a>
+      <a href="#project">Projects</a>
+      <a href="#testimonial">Testimonials</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <!-- SOCIAL COLUMN -->
+    <div class="footer-box">
+      <h3>Get in Touch</h3>
+      <div class="footer-socials">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- COPYRIGHT -->
+  <div class="footer-bottom">
+    <p>© 2025 All Rights Reserved. Designed by <a href="#">Hariharan</a>.</p>
+  </div>
+
+</footer>
+
+
+
+
+
+
+
+
+
+
+<script src="gallery.js"> </script>
+
+</body>
+</html>
